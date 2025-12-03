@@ -1,0 +1,19 @@
+# Node.js
+node_modules/
+npm-debug.log
+*.log
+
+# Output files
+sample_output.txt
+test_output*.txt
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
